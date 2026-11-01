@@ -4,7 +4,7 @@ Candle-lit carved pumpkins for your Mac desktop. **Version 3.0**
 
 A row of pumpkins sits on a "porch" just above your Dock, little ones hop onto the top edge of whichever window is in front, and bats flap past. Point at a pumpkin and it gets a fright. Clicks always pass straight through to whatever is underneath. Everything is adjusted live from a floating control panel: click the 🎃 in the menu bar.
 
- ![The six pumpkin faces](Virtual%20Pumpkin%20Porch%20v3/faces-preview.png)
+![The six pumpkin faces](https://raw.githubusercontent.com/CristinaEU1/VirtualPumpkinPorch/main/Virtual%20Pumpkin%20Porch%20v3/faces-preview.png)
 
 ## Pages
 
