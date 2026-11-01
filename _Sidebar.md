@@ -1,9 +1,9 @@
 **🎃 Pumpkin Porch**
 
 - [[Home]]
+- [[FAQ]]
 - [[Installation]]
-- [[Using Pumpkin Porch]]
 - [[Privacy and Stats]]
 - [[Sharing with Friends]]
 - [[Troubleshooting]]
-- [[FAQ]]
+- [[Using Pumpkin Porch]]
