@@ -6,7 +6,7 @@ Pumpkin Porch is built on your own Mac from its source code. It takes a few minu
 
 1. Open the [repository](https://github.com/CristinaEU1/VirtualPumpkinPorch).
 2. Click **Code → Download ZIP** and unzip it (double-click the file).
-3. Inside you'll find the **Virtual Pumpkin Patch v3** folder with `PumpkinPorch.swift`, `build.sh`, `AppIcon.png`, `README.md`, `LICENSE` and `faces-preview.png`.
+3. Inside you'll find the **Virtual Pumpkin Porch v3** folder with `PumpkinPorch.swift`, `build.sh`, `AppIcon.png`, `README.md`, `LICENSE` and `faces-preview.png`.
 
 ## 2. Install Apple's Command Line Tools (first time only)
 
@@ -21,7 +21,7 @@ Click **Install** in the window that appears and wait for it to finish. If it sa
 ## 3. Build
 
 1. In Terminal, type `cd ` (with a space after it).
-2. Drag the **Virtual Pumpkin Patch v3** folder from Finder into the Terminal window and press **Enter**.
+2. Drag the **Virtual Pumpkin Porch v3** folder from Finder into the Terminal window and press **Enter**.
 3. Run:
 
    ```
