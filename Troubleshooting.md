@@ -5,7 +5,7 @@
 Terminal isn't in the folder that holds `build.sh`. Run `ls` to see what's there:
 
 - **You see `build.sh.txt` or `build (1).sh`:** your browser renamed it. Rename it to `build.sh` in Finder, or run it by its real name in quotes, for example `bash "build (1).sh"`.
-- **You don't see `build.sh` at all:** type `cd `, drag the **Virtual Pumpkin Patch v3** folder into Terminal, press **Enter**, then run `bash build.sh` again.
+- **You don't see `build.sh` at all:** type `cd `, drag the **Virtual Pumpkin Porch v3** folder into Terminal, press **Enter**, then run `bash build.sh` again.
 
 ## `xcrun: error: invalid active developer path` or `swiftc: command not found`
 
