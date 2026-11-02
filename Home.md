@@ -1,4 +1,4 @@
-# 🎃 Pumpkin Porch
+# 🎃 Virtual Pumpkin Porch
 
 Candle-lit carved pumpkins for your Mac desktop. **Version 3.0**
 
@@ -9,7 +9,7 @@ A row of pumpkins sits on a "porch" just above your Dock, little ones hop onto t
 ## Pages
 
 - [[Installation]]: build and start the app, step by step
-- [[Using Pumpkin Porch]]: the control panel, control by control
+- [[Using Virtual Pumpkin Porch]]: the control panel, control by control
 - [[Privacy and Stats]]: opt-in data tracking, what's recorded, export and delete
 - [[Sharing with Friends]]: GitHub link, files or the ready-made app
 - [[Troubleshooting]]: common problems and fixes
@@ -27,6 +27,6 @@ A row of pumpkins sits on a "porch" just above your Dock, little ones hop onto t
 
 ## Credits
 
-Inspired by [Fall Desktop](https://github.com/starrlord/FallDesktop) for Windows by starrlord. Pumpkin Porch is a separate, original Mac app and shares no code with it.
+Inspired by [Fall Desktop](https://github.com/starrlord/FallDesktop) for Windows by starrlord. Virtual Pumpkin Porch is a separate, original Mac app and shares no code with it.
 
 Written with the help of Claude.
