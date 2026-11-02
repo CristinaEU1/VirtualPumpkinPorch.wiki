@@ -6,4 +6,4 @@
 - [[Privacy and Stats]]
 - [[Sharing with Friends]]
 - [[Troubleshooting]]
-- [[Using Pumpkin Porch]]
+- [[Using Virtual Pumpkin Porch]]
