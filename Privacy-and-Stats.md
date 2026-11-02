@@ -3,13 +3,13 @@
 ## The short version
 
 - **Opt-in:** data tracking is **off** until you turn it on.
-- **Local only:** everything stays on your Mac. Pumpkin Porch makes no network connections at all.
+- **Local only:** everything stays on your Mac. Virtual Pumpkin Porch makes no network connections at all.
 - **Anonymous:** records carry a random ID, not your name.
 - **Your choice:** keep your data to yourself, or share an export with the app's author to support research on the app.
 
 ## Turning tracking on or off
 
-On first launch, Pumpkin Porch explains what it records and asks whether to turn tracking on. You can change your mind anytime with the **Data tracking** switch in the panel's **Your data** section.
+On first launch, Virtual Pumpkin Porch explains what it records and asks whether to turn tracking on. You can change your mind anytime with the **Data tracking** switch in the panel's **Your data** section.
 
 - **On:** the app records the events below and updates your totals.
 - **Off:** all recording stops. What was already recorded stays on your Mac until you delete it.
@@ -46,7 +46,7 @@ The app needs no special macOS permissions (no Screen Recording, no Accessibilit
 ## Where it lives
 
 ```
-~/Library/Application Support/Pumpkin Porch/
+~/Library/Application Support/Virtual Pumpkin Porch/
 ```
 
 | File | What's in it |
