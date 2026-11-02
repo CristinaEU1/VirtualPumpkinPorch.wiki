@@ -1,4 +1,4 @@
-# Using Pumpkin Porch
+# Using Virtual Pumpkin Porch
 
 Click the **🎃 in the menu bar** to open the control panel. Every change applies instantly.
 
@@ -36,7 +36,7 @@ Click the **🎃 in the menu bar** to open the control panel. Every change appli
 |---|---|
 | **Pause** | Hides everything and stops the animation until you switch it off |
 | **Hide in full-screen apps** | On: when a screen shows an app in full screen (the green button, or Control + Command + F), every pumpkin and bat on that screen disappears until you leave full screen. Off: they join you there too. A large or maximised window is not full screen |
-| **Start at login** | Starts Pumpkin Porch when you log in (macOS 13 or later; move the app to Applications first) |
+| **Start at login** | Starts Virtual Pumpkin Porch when you log in (macOS 13 or later; move the app to Applications first) |
 | **Remember my choices** | On: your settings come back next time. Off: the app starts with the defaults |
 
 ### Look
@@ -47,7 +47,7 @@ Click the **🎃 in the menu bar** to open the control panel. Every change appli
 
 Turn data tracking on or off, open the data folder, export or delete your data, and see your totals. See [[Privacy and Stats]].
 
-At the bottom: **About Pumpkin Porch** and **Quit**.
+At the bottom: **About Virtual Pumpkin Porch** and **Quit**.
 
 ## The six faces
 
