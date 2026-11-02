@@ -1,7 +1,7 @@
 # FAQ
 
 **Does it work on Windows or Linux?**
-No, Pumpkin Porch is Mac only. On Windows, have a look at [Fall Desktop](https://github.com/starrlord/FallDesktop), which inspired it.
+No, Virtual Pumpkin Porch is Mac only. On Windows, have a look at [Fall Desktop](https://github.com/starrlord/FallDesktop), which inspired it.
 
 **Does it slow my Mac down?**
 Hardly. It only redraws the small areas where pumpkins and bats move, about 30 times a second, and sits idle otherwise.
@@ -16,7 +16,7 @@ The recorded usage data can support research on the app. It's entirely optional,
 Distributing a ready-to-run Mac app needs a paid Apple developer certificate. Building it from source on your own Mac avoids that, and lets you read exactly what it does.
 
 **Can I change it?**
-Yes. It's MIT-licensed. Edit `PumpkinPorch.swift`, run `bash build.sh` again, and enjoy your own pumpkins. Sharing your changes back is always welcome.
+Yes. It's MIT-licensed. Edit `VirtualPumpkinPorch.swift`, run `bash build.sh` again, and enjoy your own pumpkins. Sharing your changes back is always welcome.
 
 **Can I use it all year?**
 Of course. Switch to cute faces for a cozy autumn look, or pause it whenever you like.
