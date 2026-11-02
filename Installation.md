@@ -48,7 +48,7 @@ On macOS 12, add it by hand: **System Settings → General → Login Items → +
 
 ## Update to a newer version
 
-1. Quit the running app from the 🎃 (in 3.0, **Quit** is at the bottom of the panel; in earlier versions, it's in the menu). Do this before rebuilding: the app saves your stats every 30 seconds and when you quit, so quitting properly keeps the last few seconds too.
+1. Quit the running app from the 🎃 (from 3.0 on, **Quit** is at the bottom of the panel; in earlier versions, it's in the menu). Do this before rebuilding: the app saves your stats every 30 seconds and when you quit, so quitting properly keeps the last few seconds too.
 2. Replace the old files (`VirtualPumpkinPorch.swift`, `build.sh`, `AppIcon.png`) with the new ones.
 3. Run `bash build.sh` again and reopen the app.
 
