@@ -12,7 +12,7 @@ Click the **🎃 in the menu bar** to open the control panel. Every change appli
 - **The porch:** a row of pumpkins sits just above the Dock on every screen.
 - **The window-sitters:** up to three small pumpkins hop onto the top edge of whichever window is in front. Switch or move windows and they hop after it. When a window fills the whole screen, there's no room on top, so they wait until there is.
 - **Frights:** point at any pumpkin and it gets a fright.
-- **Bats:** bats with glowing eyes flap across now and then.
+- **Bats:** bats with glowing eyes flap across now and then, in front of your windows or behind them.
 - **Clicks pass through:** you can click, type and drag through the pumpkins as if they weren't there.
 
 ## The control panel
@@ -27,6 +27,7 @@ Click the **🎃 in the menu bar** to open the control panel. Every change appli
 | **Candle glow** | From off to a bright, warm glow around each pumpkin |
 | **Sit on windows** | Turns the window-sitters on or off, and sets how many (1, 2 or 3) |
 | **Bats** | Off, Rare (every minute or two), Normal (every half-minute or so) or Flock (groups of 3–5) |
+| **Bats in front of windows** | On: bats fly in front of everything. Off: they fly behind all your open windows, just above the desktop wallpaper and icons, so you only see them where the desktop shows through. The pumpkins aren't affected |
 | **Fright reaction** | **Gentle wobble** or **Big jump** |
 | **Rearrange the pumpkins** | New spots, sizes and faces |
 
