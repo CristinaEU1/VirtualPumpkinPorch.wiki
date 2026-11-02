@@ -15,7 +15,7 @@ Apple's Command Line Tools aren't installed. Run `xcode-select --install`, finis
 
 Copy the full error text and [open an issue](https://github.com/CristinaEU1/VirtualPumpkinPorch/issues).
 
-## "Pumpkin Porch can't be opened"
+## "Virtual Pumpkin Porch can't be opened"
 
 This happens with a copy you received from someone else. Right-click the app → **Open → Open**, or **System Settings → Privacy & Security → Open Anyway**. An app you built yourself opens normally.
 
@@ -37,11 +37,11 @@ The app was built on a different kind of Mac (Apple Silicon vs Intel). Build it 
 
 ## How do I stop it starting at login?
 
-Switch off **Start at login** in the panel, or go to **System Settings → General → Login Items**, select **Pumpkin Porch** and click **−**.
+Switch off **Start at login** in the panel, or go to **System Settings → General → Login Items**, select **Virtual Pumpkin Porch** and click **−**.
 
 ## Start at login won't switch on
 
-Move **Pumpkin Porch.app** into your **Applications** folder and try again. If macOS asks, allow it in **System Settings → General → Login Items**. The switch needs macOS 13 or later.
+Move **Virtual Pumpkin Porch.app** into your **Applications** folder and try again. If macOS asks, allow it in **System Settings → General → Login Items**. The switch needs macOS 13 or later.
 
 ## My settings reset every time
 
